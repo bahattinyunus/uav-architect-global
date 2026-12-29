@@ -9,9 +9,6 @@
 
 # 🛸 GÖK MİMAR GLOBAL: ELİT OTONOM KOMUTA VE MİSYON MERKEZİ
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *TEKNOFEST 2026 Uluslararası İHA Yarışması Stratejik ve Otonom Sistemler Mimarisi*
 
 <div align="center">
